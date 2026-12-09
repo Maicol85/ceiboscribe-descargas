@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="CeiboScribe Transcriptor: escribe lo que se dice, en tu propia computadora. Descarga para Mac.">
+<link rel="canonical" href="https://transcriptor.ceibomed.com/">
+<title>Descargar CeiboScribe Transcriptor</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="cabecera">
+  <h1>CeiboScribe Transcriptor</h1>
+  <p class="bajada">Escribe lo que se dice, en vivo, dentro de tu propia computadora. Las
+  páginas de CeiboMed se le conectan por la red de la computadora y van recibiendo las frases.
+  Lo que escucha no sale de tu máquina.</p>
+  <p class="version">Versión 0.3.3 · para Mac</p>
+</header>
+
+<main>
+
+  <p id="deteccion" class="deteccion" hidden></p>
+
+  <p class="dos-botones">Hoy está disponible la versión para <strong>Mac</strong>. La de
+  Windows todavía no: está escrita pero nunca se probó en una Windows de verdad, y hasta que
+  eso pase no se publica.</p>
+
+  <div class="sistemas">
+
+  <!-- Mac -->
+  <section class="tarjeta" id="tarjeta-mac" aria-labelledby="titulo-mac">
+    <h2 id="titulo-mac">Mac</h2>
+    <p class="marca-sistema" id="marca-mac" hidden>Parece que estás en una Mac</p>
+
+    <p class="requisitos">Probado en una Mac con <strong>chip Apple</strong>. En Mac con chip
+    Intel <strong>no se probó</strong>. No hace falta tener Python ni instalar nada más: el
+    programa, el motor y el detector de voz vienen adentro.</p>
+
+    <p class="caja-boton">
+      <a class="boton" id="boton-mac"
+         href="https://github.com/maicol85/ceiboscribe-descargas/releases/download/v0.3.3/CeiboScribe-Transcriptor-0.3.3-mac.zip">Para
+      Mac</a>
+    </p>
+
+    <dl class="ficha">
+      <dt>Archivo</dt><dd><code>CeiboScribe-Transcriptor-0.3.3-mac.zip</code></dd>
+      <dt>Tamaño</dt><dd>13.051.054 bytes (12,4 MiB)</dd>
+      <dt>Huella SHA-256</dt>
+      <dd><code class="huella">d737bfd3a1ff44aae49b03313f1023bab80b5b36a024c158b7094af2c3bbfc97</code></dd>
+    </dl>
+
+    <div class="avisos">
+      <h3>macOS te va a frenar una vez, y se resuelve con el botón derecho</h3>
+
+      <div class="aviso">
+        <p class="aviso-titulo">Va a decir que no pudo verificar al desarrollador, o que el
+        programa está «dañado»</p>
+        <p>Las dos cosas quieren decir lo mismo: el programa <strong>todavía no está
+        firmado</strong>. Nadie pagó el sello que venden Apple y las empresas de certificados.
+        El cartel no dice que tenga un virus: dice que Apple no revisó quién lo hizo.</p>
+        <p>Hacé esto <strong>solamente</strong> con el archivo bajado de esta página.</p>
+      </div>
+    </div>
+
+    <div class="obligatorio">
+      <p><strong>El paso que no se puede saltear: abrilo con CLIC DERECHO, no con doble
+      clic.</strong></p>
+      <p>Con doble clic, macOS muestra el aviso y <strong>el único botón que te deja es
+      «Cancelar»</strong>. Con clic derecho aparece un botón <strong>Abrir</strong>, y ahí sí
+      podés seguir. Es la misma diferencia en todas las Mac, y no la arregla ningún
+      instalador: pasa antes de que el instalador llegue a correr.</p>
+      <p>De la marca que macOS le pone a lo que llega de internet <strong>se ocupa solo el
+      instalador</strong>: se la saca al programa y después comprueba que arranque de verdad.
+      No tenés que abrir la Terminal.</p>
+    </div>
+
+    <h3>Cómo instalarlo</h3>
+    <ol>
+      <li>Bajá el archivo con el botón de arriba. Termina en <code>.zip</code> y queda en tu
+      carpeta de Descargas.</li>
+      <li>Doble clic en el <code>.zip</code>. Se abre una carpeta llamada
+      <code>CeiboScribe-Transcriptor-0.3.3-mac</code>.</li>
+      <li><strong>Clic derecho</strong> (o control + clic) sobre <code>Instalar.command</code>,
+      y elegí <strong>Abrir</strong>. Con doble clic el aviso no te deja seguir; con clic
+      derecho sí.</li>
+      <li>Sale el aviso, ahora con un botón <strong>Abrir</strong>. Apretalo.</li>
+      <li>Se abre una ventana negra con letras: es el instalador contando lo que hace. Cuando
+      dice «Listo», ya está.</li>
+      <li>Cerrá la sesión de tu usuario y volvé a entrar (o reiniciá). Ahí el transcriptor
+      arranca solo y queda siempre listo.</li>
+    </ol>
+
+    <div class="aviso">
+      <p class="aviso-titulo">Por si el instalador te dijo que no pudo sacar la marca</p>
+      <p>Casi nunca pasa, y si no te lo dijo <strong>no hace falta que hagas nada de esto</strong>.
+      El instalador avisa con todas las letras cuando no pudo, y en ese caso <strong>no</strong>
+      te dice que quedó instalado. Si te lo dijo, sacala vos una sola vez y volvé a instalar:</p>
+      <ol>
+        <li>Abrí la aplicación <strong>Terminal</strong> (Aplicaciones → Utilidades).</li>
+        <li>Escribí esto, <strong>sin apretar Intro todavía</strong>, y dejá un espacio al
+        final:</li>
+      </ol>
+      <code class="comando">xattr -dr com.apple.quarantine </code>
+      <ol start="3">
+        <li>Arrastrá la carpeta <code>CeiboScribe-Transcriptor-0.3.3-mac</code> adentro de la
+        ventana de Terminal. La dirección se escribe sola.</li>
+        <li>Ahora sí, apretá Intro. No contesta nada: eso es que salió bien.</li>
+        <li>Volvé a abrir <code>Instalar.command</code> con clic derecho.</li>
+      </ol>
+      <p class="nota">El <code>-r</code> importa: sin él la marca queda puesta adentro del
+      programa y macOS lo cierra igual.</p>
+    </div>
+
+    <h3>Para sacarlo</h3>
+    <p class="quitar">Clic derecho sobre <code>Desinstalar.command</code> y
+    <strong>Abrir</strong>. Te pregunta antes de tocar tus cosas (la configuración y el modelo
+    bajado).</p>
+  </section>
+
+  <!-- Windows: todavía no -->
+  <section class="tarjeta no-disponible" id="tarjeta-windows" aria-labelledby="titulo-windows">
+    <h2 id="titulo-windows">Windows — todavía no</h2>
+    <p class="marca-sistema" id="marca-windows" hidden>Parece que estás en Windows</p>
+
+    <p class="sin-boton">No hay descarga para Windows por ahora.</p>
+
+    <p>La versión de Windows está escrita, pero <strong>nunca corrió en una computadora con
+    Windows de verdad</strong>: está hecha leyendo la documentación del sistema y nada más.
+    Repartir eso sería pedirte que la pruebes vos, con un paciente esperando. Se publica cuando
+    se haya probado.</p>
+
+    <p class="nota">Si usás Windows y querés avisar cuando esté, escribinos por el canal
+    habitual de CeiboMed.</p>
+  </section>
+
+  </div><!-- /.sistemas -->
+
+  <section class="bloque" aria-labelledby="titulo-modelo">
+    <h2 id="titulo-modelo">La primera vez: baja el modelo (1,6 GB)</h2>
+    <p>El instalador <strong>no</strong> trae el modelo que entiende lo que se dice, porque pesa
+    <strong>1,6 GB</strong> y haría que la descarga de esta página pesara eso. Lo baja el propio
+    programa, <strong>una sola vez</strong>, la primera vez que lo usás.</p>
+    <p>Vas a ver una pantalla que dice <strong>«Preparando el transcriptor»</strong>, con el
+    avance. Si se corta, sigue de donde iba: no empieza de nuevo. Cuando termina, el programa
+    comprueba que el archivo sea el original (su huella SHA-256) antes de usarlo, y si no
+    coincide lo borra y avisa.</p>
+    <p>Hace falta internet <strong>solo para eso</strong>. Después queda guardado en tu
+    computadora y no se vuelve a bajar.</p>
+    <dl class="ficha">
+      <dt>Archivo</dt><dd><code>ggml-large-v3-turbo.bin</code></dd>
+      <dt>Tamaño</dt><dd>1.624.555.275 bytes (1,51 GiB)</dd>
+      <dt>De dónde</dt>
+      <dd><a href="https://huggingface.co/ggerganov/whisper.cpp">huggingface.co/ggerganov/whisper.cpp</a></dd>
+      <dt>Huella SHA-256</dt>
+      <dd><code class="huella">1fc70f774d38eb169993ac391eea357ef47c88757ef72ee5943879b7e8e2bc69</code></dd>
+    </dl>
+    <p class="nota">Esa descarga es <strong>la única vez</strong> que el programa se conecta a
+    internet en toda su vida, y solo cuando se la pedís.</p>
+  </section>
+
+  <section class="bloque" aria-labelledby="titulo-permisos">
+    <h2 id="titulo-permisos">Los permisos que te va a pedir</h2>
+    <p>La primera vez que escuche, macOS va a pedir dos permisos, y los tenés que aceptar a
+    mano:</p>
+    <ul>
+      <li><strong>Micrófono</strong>, para escuchar lo que se dice.</li>
+      <li><strong>Grabación de audio del sistema</strong>, para escuchar el sonido de la propia
+      computadora (una clase, una reunión).</li>
+    </ul>
+    <p>Si por apuro apretaste «No permitir», se arregla en <strong>Ajustes del Sistema →
+    Privacidad y seguridad</strong>, buscando el transcriptor en esas dos listas y prendiendo el
+    interruptor. <strong>Los nombres de los menús pueden variar según tu versión de
+    macOS.</strong></p>
+  </section>
+
+  <section class="bloque" aria-labelledby="titulo-verificar">
+    <h2 id="titulo-verificar">Verificá el archivo que bajaste</h2>
+    <p>La descarga de acá arriba publica su huella (SHA-256). Si la del archivo que bajaste no
+    es exactamente esa, <strong>no lo abras</strong>.</p>
+    <p>En Mac, en la Terminal: <code>shasum -a 256</code> seguido del nombre del archivo.</p>
+  </section>
+
+  <section class="bloque cuidados" aria-labelledby="titulo-cuidados">
+    <h2 id="titulo-cuidados">Cuidados</h2>
+    <ul>
+      <li>El transcriptor escribe lo que se dice. No interpreta nada, no mide nada y no sugiere
+      ningún diagnóstico. No es un dispositivo médico certificado.</li>
+      <li><strong>El audio no se guarda en disco</strong> en ningún momento, y lo que escucha no
+      sale de tu computadora.</li>
+      <li>Escucha <strong>solo</strong> dentro de tu propia computadora, y cada pedido tiene que
+      traer una clave que el programa genera nueva en cada arranque.</li>
+      <li>Sobre música o ruido el motor puede escribir frases que nadie dijo. Hay un detector de
+      voz adentro que lo evita en la mayoría de los casos, pero <strong>revisá siempre lo que
+      salió</strong> antes de usarlo.</li>
+      <li>Recomendamos activar FileVault (el cifrado del disco) en la computadora donde corra.</li>
+      <li>En una computadora de una institución, consultá antes con informática.</li>
+    </ul>
+  </section>
+
+  <section class="bloque" aria-labelledby="titulo-licencias">
+    <h2 id="titulo-licencias">Lo que viene adentro, y con qué licencia</h2>
+    <p>El transcriptor usa tecnología Whisper. Vienen adentro del instalador: el motor
+    <strong>whisper.cpp</strong> (MIT), el <strong>detector de voz Silero</strong> (MIT) y
+    <strong>Python</strong> (PSF-2.0). El modelo que se baja aparte son los pesos de Whisper de
+    OpenAI (MIT).</p>
+    <p>Los avisos completos, con el texto de cada licencia, están en
+    <a href="NOTICES">NOTICES</a>, y la misma copia viaja adentro del instalador.
+    En <a href="LICENCIAS.md">LICENCIAS</a> está de dónde salió cada texto.</p>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <p>Si el botón no baja el archivo, entrá a
+  <a href="https://github.com/maicol85/ceiboscribe-descargas/releases/tag/v0.3.3">la página de la
+  versión 0.3.3</a> y bajá el archivo desde la sección Assets.</p>
+  <p>CeiboMed · CeiboScribe Transcriptor 0.3.3</p>
+</footer>
+
+<script src="descarga.js"></script>
+</body>
+</html>

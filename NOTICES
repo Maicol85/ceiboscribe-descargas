@@ -1,0 +1,347 @@
+AVISOS DE LICENCIA DE TERCEROS
+CeiboScribe Transcriptor
+===============================================================================
+
+Usa tecnología Whisper
+
+(Esta frase es la que se muestra en la pantalla de descarga del modelo. En la marca
+visible del producto va el nombre del producto, no el nombre del motor.)
+
+-------------------------------------------------------------------------------
+1. Whisper — OpenAI
+-------------------------------------------------------------------------------
+Modelo de reconocimiento de voz y código de investigación original.
+
+Proyecto:  https://github.com/openai/whisper
+Licencia:  MIT License
+Verificada el 2026-12-05 leyendo el archivo LICENSE del propio proyecto.
+
+    MIT License
+
+    Copyright (c) 2022 OpenAI
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
+
+-------------------------------------------------------------------------------
+2. whisper.cpp — The ggml authors
+-------------------------------------------------------------------------------
+Implementación en C/C++ del modelo Whisper, que es la que efectivamente corre el
+motor en esta computadora. Incluye la biblioteca ggml, del mismo proyecto y con la
+misma licencia.
+
+Proyecto:  https://github.com/ggml-org/whisper.cpp
+Licencia:  MIT License
+Verificada el 2026-12-05 de dos formas: leyendo el archivo LICENSE del proyecto y
+leyendo el archivo LICENSE de la copia instalada en esta computadora. Las dos dicen
+lo mismo.
+
+    MIT License
+
+    Copyright (c) 2023-2026 The ggml authors
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
+
+-------------------------------------------------------------------------------
+3. El modelo large-v3-turbo
+-------------------------------------------------------------------------------
+Archivo:   ggml-large-v3-turbo.bin
+Fuente:    https://huggingface.co/ggerganov/whisper.cpp
+Tamaño:    1624555275 bytes
+SHA-256:   1fc70f774d38eb169993ac391eea357ef47c88757ef72ee5943879b7e8e2bc69
+
+Son los pesos del modelo Whisper de OpenAI convertidos al formato de whisper.cpp.
+Les corresponde la licencia MIT de OpenAI, punto 1 de este archivo.
+
+-------------------------------------------------------------------------------
+4. ffmpeg — NO SE USA
+-------------------------------------------------------------------------------
+Queda anotado a propósito, porque es la primera pregunta que aparece cuando se
+arma un instalador que graba audio.
+
+**Este producto no usa ffmpeg en ninguna parte, ni en Mac ni en Windows, ni para
+el micrófono ni para el sonido de la computadora, y no viaja adentro del
+instalador.** Se revisó el proyecto entero el 2026-12-06 buscando la palabra:
+aparece una sola vez, en la bitácora, y es para decir que se eligió NO
+depender de él.
+
+Cómo se captura el audio, entonces:
+  - En Mac, con el ayudante nativo del propio proyecto (ayudante_mac/), escrito
+    en Swift, que usa AVFoundation y CoreAudio: piezas del propio macOS.
+  - En Windows, con WASAPI, que es la pieza de audio del propio Windows, usada
+    directamente desde Python.
+
+Por eso no hay nada que decidir sobre la licencia de ffmpeg (que, según cómo
+esté compilado, puede ser LGPL o GPL, con obligaciones distintas): no hay
+ffmpeg. Si algún día se lo agregara, esta decisión habría que rehacerla.
+
+-------------------------------------------------------------------------------
+5. Python — Python Software Foundation
+-------------------------------------------------------------------------------
+Viaja adentro del instalador: el programa empaquetado lleva el intérprete de
+Python adentro, para que el médico no tenga que instalarlo.
+
+Proyecto:  https://www.python.org
+Licencia:  Python Software Foundation License Version 2 (PSF-2.0)
+Verificada el 2026-12-06 leyendo https://docs.python.org/3/license.html
+
+La licencia pide dos cosas al redistribuir (numerales 2 y 3): conservar el aviso
+de copyright, y resumir los cambios si se modificó Python. Acá no se modifica
+Python: viaja tal como lo publica la PSF.
+
+    Copyright (c) 2001 Python Software Foundation; All Rights Reserved
+
+    PYTHON SOFTWARE FOUNDATION LICENSE VERSION 2
+
+    1. This LICENSE AGREEMENT is between the Python Software Foundation ("PSF"),
+    and the Individual or Organization ("Licensee") accessing and otherwise
+    using this software ("Python") in source or binary form and its associated
+    documentation.
+
+    2. Subject to the terms and conditions of this License Agreement, PSF hereby
+    grants Licensee a nonexclusive, royalty-free, world-wide license to
+    reproduce, analyze, test, perform and/or display publicly, prepare
+    derivative works, distribute, and otherwise use Python alone or in any
+    derivative version, provided, however, that PSF's License Agreement and
+    PSF's notice of copyright, i.e., "Copyright (c) 2001 Python Software
+    Foundation; All Rights Reserved" are retained in Python alone or in any
+    derivative version prepared by Licensee.
+
+    3. In the event Licensee prepares a derivative work that is based on or
+    incorporates Python or any part thereof, and wants to make the derivative
+    work available to others as provided herein, then Licensee hereby agrees to
+    include in any such work a brief summary of the changes made to Python.
+
+    4. PSF is making Python available to Licensee on an "AS IS" basis. PSF MAKES
+    NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED. BY WAY OF EXAMPLE, BUT
+    NOT LIMITATION, PSF MAKES NO AND DISCLAIMS ANY REPRESENTATION OR WARRANTY OF
+    MERCHANTABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE OF
+    PYTHON WILL NOT INFRINGE ANY THIRD PARTY RIGHTS.
+
+    5. PSF SHALL NOT BE LIABLE TO LICENSEE OR ANY OTHER USERS OF PYTHON FOR ANY
+    INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES OR LOSS AS A RESULT OF
+    MODIFYING, DISTRIBUTING, OR OTHERWISE USING PYTHON, OR ANY DERIVATIVE
+    THEREOF, EVEN IF ADVISED OF THE POSSIBILITY THEREOF.
+
+    6. This License Agreement will automatically terminate upon a material
+    breach of its terms and conditions.
+
+    7. Nothing in this License Agreement shall be deemed to create any
+    relationship of agency, partnership, or joint venture between PSF and
+    Licensee. This License Agreement does not grant permission to use PSF
+    trademarks or trade name in a trademark sense to endorse or promote products
+    or services of Licensee, or any third party.
+
+    8. By copying, installing or otherwise using Python, Licensee agrees to be
+    bound by the terms and conditions of this License Agreement.
+
+-------------------------------------------------------------------------------
+6. PyObjC — Ronald Oussoren y colaboradores
+-------------------------------------------------------------------------------
+Viaja adentro del instalador de Mac, y SOLO del de Mac: es lo que usa el ícono
+de la barra de arriba para hablar con las piezas de ventanas del sistema.
+
+Proyecto:  https://github.com/ronaldoussoren/pyobjc
+Licencia:  MIT
+
+Lo que viaja adentro son dos paquetes del mismo proyecto y del mismo autor:
+  - pyobjc-core 12.2.2        (el módulo «objc»)
+  - pyobjc-framework-Cocoa 12.2.2  (AppKit, Foundation, CoreFoundation)
+
+RESUELTO EL 2026-12-09. El texto de abajo se leyó del archivo LICENSE.txt que
+trae el propio paquete instalado que se empaquetó —pyobjc-framework-Cocoa
+12.2.2, en la ficha del paquete—, sin bajar nada de internet.
+SHA-256 de ese archivo: 0ca04b07928d4872b9d9bb22187ca0426dd8bfab08f26eada0999a71dc81aaff
+
+ANOTADO PARA QUE NO CONFUNDA: pyobjc-core NO trae el archivo de licencia
+adentro; su ficha declara «MIT» y nada más. El texto completo, con el aviso de
+copyright, viene en el paquete de Cocoa. Son el mismo proyecto, el mismo autor y
+la misma licencia, y el aviso de copyright que el MIT pide que viaje con el
+producto es el que está acá abajo.
+
+    (This is the MIT license, note that libffi-src is a separate product with
+    its own license)
+
+    Copyright 2002, 2003 - Bill Bumgarner, Ronald Oussoren, Steve Majewski,
+    Lele Gaifax, et.al.
+    Copyright 2003-2025 - Ronald Oussoren
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
+
+SOBRE libffi, QUE EL PROPIO AVISO DEJA AFUERA: dice que «libffi-src» es un
+producto aparte con su propia licencia. Se revisó el 2026-12-09 qué pasa con eso
+en lo que repartimos, porque el binario de pyobjc la nombra:
+
+  - No hay ningún archivo de libffi en el paquete instalado ni adentro del
+    programa armado: se buscó y no aparece ninguno.
+  - El binario de pyobjc NO la trae compilada adentro: la pide prestada a
+    /usr/lib/libffi.dylib, que es parte del propio macOS y está en todas las
+    Mac. Lo confirma la lista de bibliotecas que declara ese binario.
+  - El armador del paquete, además, no copia nada de /usr/lib ni de /System a
+    propósito, justamente porque eso ya está en la computadora del médico.
+
+O sea: libffi se usa, pero la que usa es la de Apple, y de libffi no viaja nada
+adentro de nuestro instalador. No hay licencia de libffi que agregar. Si algún
+día se armara pyobjc desde el código fuente, habría que rehacer esta cuenta.
+
+-------------------------------------------------------------------------------
+7. PyInstaller — el empaquetador
+-------------------------------------------------------------------------------
+PyInstaller es la herramienta que arma el programa. La herramienta en sí NO
+viaja adentro del instalador; lo que sí viaja es su «bootloader»: un pedacito de
+programa que PyInstaller mete adentro del ejecutable y que es el que arranca
+todo.
+
+Proyecto:  https://github.com/pyinstaller/pyinstaller
+Versión mirada: 6.22.3, publicada el 2026-09-12
+Licencia:  GPL versión 2 o posterior, CON UNA EXCEPCIÓN para el bootloader
+Verificada el 2026-12-06 leyendo el campo «license» en PyPI y el archivo
+COPYING.txt del proyecto.
+
+RESUELTO EL 2026-12-09. Lo de abajo se copió del archivo COPYING.txt que trae el
+propio PyInstaller 6.22.3 instalado en el entorno de armado de este proyecto, que
+es exactamente la versión con la que se arma el programa. No se bajó nada de
+internet.
+
+El aviso de copyright, textual:
+
+    Copyright (c) 2010-2023, PyInstaller Development Team
+    Copyright (c) 2005-2009, Giovanni Bajo
+    Based on previous work under copyright (c) 2002 McMillan Enterprises, Inc.
+
+    PyInstaller is licensed under the terms of the GNU General Public License
+    as published by the Free Software Foundation; either version 2 of the License,
+    or (at your option) any later version.
+
+La excepción, textual y completa:
+
+    Bootloader Exception
+    --------------------
+
+    In addition to the permissions in the GNU General Public License, the
+    authors give you unlimited permission to link or embed compiled bootloader
+    and related files into combinations with other programs, and to distribute
+    those combinations without any restriction coming from the use of those
+    files. (The General Public License restrictions do apply in other respects;
+    for example, they cover modification of the files, and distribution when
+    not linked into a combined executable.)
+
+    Bootloader and Related Files
+    ----------------------------
+
+    Bootloader and related files are files which are embedded within the
+    final executable. This includes files in directories:
+
+    ./bootloader/
+    ./PyInstaller/loader
+
+QUÉ SIGNIFICA PARA NOSOTROS: empaquetar CeiboScribe con PyInstaller y repartir
+el instalador no obliga a publicar el código de CeiboScribe. Eso es justamente
+lo que la excepción permite. Las restricciones de la GPL siguen valiendo para lo
+demás: por ejemplo, si se modificara el bootloader, o si se distribuyera
+PyInstaller por separado. No hacemos ninguna de las dos cosas.
+
+LO QUE SE REVISÓ ADEMÁS, PORQUE EL MISMO COPYING.txt LO MENCIONA: PyInstaller
+puede meter adentro del ejecutable otros archivos suyos que NO van con la GPL
+sino con la licencia Apache 2.0 —los «run-time hooks» y módulos como la pantalla
+de bienvenida (pyi_splash)—. Se miró el programa armado el 2026-12-09 y no hay
+ninguno de esos adentro: no se usa pantalla de bienvenida ni ningún gancho de
+esos. Lo único de PyInstaller que viaja es el bootloader, que es lo que la
+excepción de arriba cubre. Si algún día se usara alguno, habría que agregar acá
+la licencia Apache 2.0.
+
+-------------------------------------------------------------------------------
+8. Silero VAD — el detector de voz
+-------------------------------------------------------------------------------
+Viaja adentro del instalador. Es el modelo que usa el motor para saber si lo que
+suena es habla **antes** de ponerse a escribir. Medido en esta computadora: con
+él, sobre ruido de televisor, tecleo y casi silencio, el motor devolvió cero
+frases (y tardó la mitad). Sobre voz de verdad no cambió nada.
+
+Archivo:   ggml-silero-v5.1.2.bin
+Tamaño:    885098 bytes
+SHA-256:   29940d98d42b91fbd05ce489f3ecf7c72f0a42f027e4875919a28fb4c04ea2cf
+Fuente del archivo convertido:
+           https://huggingface.co/ggml-org/whisper-vad
+Proyecto original:
+           https://github.com/snakers4/silero-vad
+Licencia:  MIT License
+
+Verificada el 2026-12-06 de dos formas: leyendo el archivo LICENSE del proyecto
+original, y mirando la licencia que declara el repositorio del archivo
+convertido a formato ggml, que también dice MIT.
+
+    MIT License
+
+    Copyright (c) 2020-present Silero Team
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
+
+NOTA SOBRE LA PROMESA DE «NADA SALE A INTERNET»: este modelo viaja adentro del
+instalador justamente para no agregar una segunda conexión hacia afuera. La
+única conexión que hace el programa en toda su vida sigue siendo la del modelo
+grande, y solo cuando se la pide.
+
