@@ -53,28 +53,27 @@
     </dl>
 
     <div class="avisos">
-      <h3>macOS te va a frenar una vez, y se resuelve con el botón derecho</h3>
+      <h3>macOS te va a frenar la primera vez</h3>
 
       <div class="aviso">
-        <p class="aviso-titulo">Va a decir que no pudo verificar al desarrollador, o que el
-        programa está «dañado»</p>
-        <p>Las dos cosas quieren decir lo mismo: el programa <strong>todavía no está
+        <p class="aviso-titulo">Te va a decir que «no se abrió» el archivo, que no se pudo
+        verificar al desarrollador, o que el programa está «dañado»</p>
+        <p>Las tres cosas quieren decir lo mismo: el programa <strong>todavía no está
         firmado</strong>. Nadie pagó el sello que venden Apple y las empresas de certificados.
         El cartel no dice que tenga un virus: dice que Apple no revisó quién lo hizo.</p>
+        <p>Se destraba en un minuto. Abajo están los dos caminos para hacerlo.</p>
         <p>Hacé esto <strong>solamente</strong> con el archivo bajado de esta página.</p>
       </div>
     </div>
 
     <div class="obligatorio">
-      <p><strong>El paso que no se puede saltear: abrilo con CLIC DERECHO, no con doble
-      clic.</strong></p>
-      <p>Con doble clic, macOS muestra el aviso y <strong>el único botón que te deja es
-      «Cancelar»</strong>. Con clic derecho aparece un botón <strong>Abrir</strong>, y ahí sí
-      podés seguir. Es la misma diferencia en todas las Mac, y no la arregla ningún
-      instalador: pasa antes de que el instalador llegue a correr.</p>
-      <p>De la marca que macOS le pone a lo que llega de internet <strong>se ocupa solo el
-      instalador</strong>: se la saca al programa y después comprueba que arranque de verdad.
-      No tenés que abrir la Terminal.</p>
+      <p><strong>Lo único que NO tenés que hacer: no lo muevas al basurero.</strong></p>
+      <p>En las Mac más nuevas el cartel dice <strong>«No se abrió “Instalar.command”»</strong> y
+      te deja solamente dos botones: <strong>Mover al basurero</strong> y <strong>Listo</strong>.
+      <strong>Apretá «Listo».</strong> Si apretás «Mover al basurero», se borra el instalador y
+      lo tenés que bajar de nuevo.</p>
+      <p>Tampoco te preocupes si no aparece ningún botón <strong>Abrir</strong>: en esas Mac no
+      aparece. El instalador se abre igual, por cualquiera de los dos caminos de acá abajo.</p>
     </div>
 
     <h3>Cómo instalarlo</h3>
@@ -83,15 +82,57 @@
       carpeta de Descargas.</li>
       <li>Doble clic en el <code>.zip</code>. Se abre una carpeta llamada
       <code>CeiboScribe-Transcriptor-0.3.3-mac</code>.</li>
-      <li><strong>Clic derecho</strong> (o control + clic) sobre <code>Instalar.command</code>,
-      y elegí <strong>Abrir</strong>. Con doble clic el aviso no te deja seguir; con clic
-      derecho sí.</li>
-      <li>Sale el aviso, ahora con un botón <strong>Abrir</strong>. Apretalo.</li>
+    </ol>
+
+    <p>Lo que falta es abrir <code>Instalar.command</code>, que es el archivo que hace la
+    instalación. Para eso elegí <strong>uno</strong> de estos dos caminos: los dos terminan en lo
+    mismo, no hace falta hacer los dos.</p>
+
+    <h4>Camino A — por Ajustes del Sistema</h4>
+    <ol>
+      <li>Doble clic en <code>Instalar.command</code>. Va a salir el cartel que dice que no se
+      abrió.</li>
+      <li>Apretá <strong>Listo</strong>. (No «Mover al basurero».)</li>
+      <li>Abrí <strong>Ajustes del Sistema</strong>: el engranaje, en el Dock o en el menú de la
+      manzana, arriba a la izquierda.</li>
+      <li>Entrá a <strong>Privacidad y seguridad</strong> y bajá hasta donde dice
+      <strong>Seguridad</strong>. Ahí va a haber un renglón que nombra a
+      <code>Instalar.command</code>, con un botón <strong>Abrir igualmente</strong>.</li>
+      <li>Apretá <strong>Abrir igualmente</strong>. Te va a pedir tu contraseña o tu huella.</li>
+      <li>Sale un último aviso, y <strong>ese sí tiene botón «Abrir»</strong>. Apretalo.</li>
+    </ol>
+    <p class="nota">Ese renglón de «Seguridad» aparece recién después de haber intentado abrir el
+    archivo, y por un rato. Si no lo ves, volvé a dar doble clic en
+    <code>Instalar.command</code>, apretá «Listo» y mirá de nuevo. <strong>Los nombres de los
+    menús pueden variar según tu versión de macOS.</strong></p>
+
+    <h4>Camino B — por la Terminal</h4>
+    <p>Es el camino más corto, y es el que está probado en una Mac nueva. No hay que escribir
+    ningún comando: la dirección del archivo se escribe sola.</p>
+    <ol>
+      <li>Abrí la aplicación <strong>Terminal</strong> (Aplicaciones → Utilidades; o buscala con
+      la lupa, escribiendo «Terminal»).</li>
+      <li><strong>Arrastrá</strong> el archivo <code>Instalar.command</code> desde la carpeta
+      hasta adentro de la ventana de Terminal, y soltalo ahí. La dirección se escribe sola.</li>
+      <li>Apretá <strong>Intro</strong>.</li>
+    </ol>
+
+    <h3>Después, con cualquiera de los dos caminos</h3>
+    <ol>
       <li>Se abre una ventana negra con letras: es el instalador contando lo que hace. Cuando
       dice «Listo», ya está.</li>
       <li>Cerrá la sesión de tu usuario y volvé a entrar (o reiniciá). Ahí el transcriptor
       arranca solo y queda siempre listo.</li>
     </ol>
+
+    <div class="aviso">
+      <p class="aviso-titulo">Si tenés una Mac de hace unos años</p>
+      <p>En las Mac más viejas, hacer <strong>clic derecho</strong> (o control + clic) sobre
+      <code>Instalar.command</code> y elegir <strong>Abrir</strong> también destraba el cartel:
+      ahí aparece un botón <strong>Abrir</strong> y con eso alcanza. En las Mac más nuevas ese
+      botón <strong>ya no aparece</strong>, así que no cuentes con eso: si no te sale, usá el
+      Camino A o el Camino B.</p>
+    </div>
 
     <div class="aviso">
       <p class="aviso-titulo">Por si el instalador te dijo que no pudo sacar la marca</p>
@@ -108,16 +149,16 @@
         <li>Arrastrá la carpeta <code>CeiboScribe-Transcriptor-0.3.3-mac</code> adentro de la
         ventana de Terminal. La dirección se escribe sola.</li>
         <li>Ahora sí, apretá Intro. No contesta nada: eso es que salió bien.</li>
-        <li>Volvé a abrir <code>Instalar.command</code> con clic derecho.</li>
+        <li>Volvé a abrir <code>Instalar.command</code>, con el Camino A o con el Camino B.</li>
       </ol>
       <p class="nota">El <code>-r</code> importa: sin él la marca queda puesta adentro del
       programa y macOS lo cierra igual.</p>
     </div>
 
     <h3>Para sacarlo</h3>
-    <p class="quitar">Clic derecho sobre <code>Desinstalar.command</code> y
-    <strong>Abrir</strong>. Te pregunta antes de tocar tus cosas (la configuración y el modelo
-    bajado).</p>
+    <p class="quitar">Abrí <code>Desinstalar.command</code> de la misma manera que abriste el
+    instalador —con el Camino A o con el Camino B—, porque es el mismo tipo de archivo y macOS lo
+    frena igual. Te pregunta antes de tocar tus cosas (la configuración y el modelo bajado).</p>
   </section>
 
   <!-- Windows: todavía no -->

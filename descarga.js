@@ -94,7 +94,7 @@
     tarjetaMac.classList.add('destacada', 'primera');
     tarjetaWindows.classList.add('segunda');
     texto(document.getElementById('marca-mac'), 'Parece que estás en una Mac');
-    texto(cartel, 'Parece que estás en una Mac: la descarga que te toca es «Para Mac», en la tarjeta resaltada. Ojo con un detalle: el instalador se abre con CLIC DERECHO → Abrir, porque con doble clic macOS no te deja seguir.');
+    texto(cartel, 'Parece que estás en una Mac: la descarga que te toca es «Para Mac», en la tarjeta resaltada. Ojo con un detalle: la primera vez macOS va a frenar el instalador y puede dejarte sólo el botón «Listo». No lo muevas al basurero: abajo están los dos caminos para abrirlo.');
   } else if (sistema === 'windows') {
     /* No se resalta nada, porque no hay nada que bajar. Decirle «bajá esto» a
        quien no puede sería peor que no decirle nada. */
